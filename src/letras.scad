@@ -11,7 +11,7 @@ RIDGE_H   = is_undef(RIDGE_H)   ? 4.0 : RIDGE_H;   // altura (Z) das ripas
 // - Linguetas em cima (z >= letter_thick)
 // - Ocupa 3 GAPS + 3 RIPAS na vertical (UNIT_H)
 //----------------------------------------------------------
-KEY_CLR_Y = 0.05;   // folga lateral da lingueta (dentro do VÃO) em Y
+KEY_CLR_Y = 0.1;   // folga lateral da lingueta (dentro do VÃO) em Y
 KEY_CLR_Z = 0.20;   // folga de altura (Z) da lingueta
 $fn = 48;
 

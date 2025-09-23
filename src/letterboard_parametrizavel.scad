@@ -6,8 +6,8 @@
 ////////////////////////////////////////////////////////////
 
 // ===== Base
-BOARD_W   = 50;   // largura (X)
-TARGET_H  = 50;   // altura alvo (Y) — truncada p/ terminar em ripa
+BOARD_W   = 150;   // largura (X)
+TARGET_H  = 250;   // altura alvo (Y) — truncada p/ terminar em ripa
 BOARD_T   = 2;     // espessura da placa (Z)
 
 // ===== Ripas
