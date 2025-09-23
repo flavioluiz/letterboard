@@ -6,7 +6,7 @@ letter_tile_with_keys_inverted(
   txt="S",
   letter_thick=2.0,
   font="DejaVu Sans:style=Bold",
-  keys_x = [[0], [], [0]],
-  keys_len = [[4], [], [4]],
+  keys_x = [[0], [0.4], [-6]],
+  keys_len = [[4], [2.5], [3]],
   preview_guides=true
 );
